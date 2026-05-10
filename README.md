@@ -1,11 +1,16 @@
-# AI Agricultural Advisory System
+# AI Farmer Query Support 🌱
 
-This repository contains the architecture and initial skeleton for an AI-powered Agricultural Advisory System tailored for farmers in India.
+An AI-powered agricultural support system designed to help farmers get quick and accessible solutions for crop, soil, fertilizer, and farming-related queries using NLP, Machine Learning, and voice processing technologies.
 
 ## System Architecture
 
-The project is structured in a modular fashion to support future scale, incorporating NLP, voice processing, and predictive ML models for agriculture. 
-
+## Features
+- AI-powered farmer query assistance
+- Crop recommendation system
+- Voice processing support
+- Predictive ML models
+- User-friendly web interface
+- Weather and agriculture insights
 ### Modules
 - **api_backend**: FastAPI-based REST API serving the core functionalities.
 - **config**: Configuration files for API keys, model paths, etc.
