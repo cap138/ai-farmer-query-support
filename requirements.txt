@@ -1,0 +1,11 @@
+fastapi
+pandas
+numpy
+scikit-learn
+transformers
+torch
+whisper
+faiss-cpu
+requests
+beautifulsoup4
+uvicorn

@@ -1,0 +1,14 @@
+agri_ai_advisory_system/
+├── api_backend/
+├── config/
+├── data/
+├── datasets/
+├── documentation/
+├── frontend_interface/
+├── models/
+├── nlp/
+├── pipelines/
+├── recommendation_engine/
+├── tests/
+├── utils/
+└── voice_processing/
